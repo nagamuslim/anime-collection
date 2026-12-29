@@ -3845,9 +3845,16 @@
           "title": "A Certain Item of Dark Side - Episode 10",
           "url": "https://www.youtube.com/watch?v=iW5NMtcV4Ng",
           "video_id": "iW5NMtcV4Ng"
+        },
+        {
+          "animeName": "A Certain Item of Dark Side",
+          "episode": 11,
+          "title": "A Certain Item of Dark Side - Episode 11",
+          "url": "https://www.youtube.com/watch?v=M2yi6T8HjsQ",
+          "video_id": "M2yi6T8HjsQ"
         }
       ],
-      "episode_count": 10,
+      "episode_count": 11,
       "thumbnail_video_id": "l4h0in-XX7s",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -6075,9 +6082,18 @@
           "video_id": "1HVinc9TJik",
           "is_marathon": true,
           "is_donghua": true
+        },
+        {
+          "animeName": "A Mortal's Journey S5: The War of Molan",
+          "episode": 30,
+          "title": "A Mortal's Journey S5: The War of Molan #30 (ENG sub)【Ani-Mi Asia】",
+          "url": "https://www.youtube.com/watch?v=jZ9upEzhPgA",
+          "video_id": "jZ9upEzhPgA",
+          "is_marathon": true,
+          "is_donghua": true
         }
       ],
-      "episode_count": 29,
+      "episode_count": 30,
       "thumbnail_video_id": "b9mcqMJS0ww",
       "min_episode": 1,
       "marathon_video_id": "b9mcqMJS0ww",
@@ -7998,9 +8014,27 @@
           "video_id": "hHu0o5KcVYQ",
           "is_donghua": true,
           "is_marathon": true
+        },
+        {
+          "animeName": "Above the Abyss",
+          "episode": 38,
+          "title": "【Above the Abyss】EP38 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=UiqdYGhZWJA",
+          "video_id": "UiqdYGhZWJA",
+          "is_donghua": true,
+          "is_marathon": true
+        },
+        {
+          "animeName": "Above the Abyss",
+          "episode": 39,
+          "title": "【Above the Abyss】EP39 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=qTAsysWjJqg",
+          "video_id": "qTAsysWjJqg",
+          "is_donghua": true,
+          "is_marathon": true
         }
       ],
-      "episode_count": 32,
+      "episode_count": 34,
       "thumbnail_video_id": "fEXwJN7uELo",
       "min_episode": 1,
       "marathon_video_id": "fEXwJN7uELo",
@@ -9394,9 +9428,16 @@
           "title": "Aku Memulai Hidup Sebagai Penyihir Terkuat di Dunia - Episode 11",
           "url": "https://www.youtube.com/watch?v=lsFzLxh91UI",
           "video_id": "lsFzLxh91UI"
+        },
+        {
+          "animeName": "Aku Memulai Hidup Sebagai Penyihir Terkuat di Dunia",
+          "episode": 12,
+          "title": "Aku Memulai Hidup Sebagai Penyihir Terkuat di Dunia - Episode 12",
+          "url": "https://www.youtube.com/watch?v=PyBqBHxduT4",
+          "video_id": "PyBqBHxduT4"
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "nWwEOtQqIRo",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -20449,9 +20490,17 @@
           "url": "https://www.youtube.com/watch?v=ORy4ITmgKJY",
           "video_id": "ORy4ITmgKJY",
           "is_marathon": true
+        },
+        {
+          "animeName": "Battle Spirits [Re] ZEKKAI NO KU",
+          "episode": 12,
+          "title": "《Battle Spirits [Re] ZEKKAI NO KU》#12 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=UG5ChBgXTaU",
+          "video_id": "UG5ChBgXTaU",
+          "is_marathon": true
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "3umS7qVj2kg",
       "min_episode": 1,
       "marathon_video_id": "3umS7qVj2kg",
@@ -67434,9 +67483,17 @@
           "url": "https://www.youtube.com/watch?v=ffheYyqHASs",
           "video_id": "ffheYyqHASs",
           "is_marathon": true
+        },
+        {
+          "animeName": "HOTEL INHUMANS",
+          "episode": 26,
+          "title": "《HOTEL INHUMANS》#26 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=XDMhmECcrig",
+          "video_id": "XDMhmECcrig",
+          "is_marathon": true
         }
       ],
-      "episode_count": 25,
+      "episode_count": 26,
       "thumbnail_video_id": "z9hDfbTl9FE",
       "min_episode": 1,
       "marathon_video_id": "z9hDfbTl9FE",
@@ -70055,50 +70112,50 @@
           "animeName": "Hyouka",
           "episode": 1,
           "title": "Hyouka - Episode 1",
-          "url": "https://www.youtube.com/watch?v=b6B1febQpvE",
-          "video_id": "b6B1febQpvE"
+          "url": "https://www.youtube.com/watch?v=gWcoYbb4Aik",
+          "video_id": "gWcoYbb4Aik"
         },
         {
           "animeName": "Hyouka",
           "episode": 2,
           "title": "Hyouka - Episode 2",
-          "url": "https://www.youtube.com/watch?v=EF42QiNsxco",
-          "video_id": "EF42QiNsxco"
+          "url": "https://www.youtube.com/watch?v=vzZ7GSQXbAE",
+          "video_id": "vzZ7GSQXbAE"
         },
         {
           "animeName": "Hyouka",
           "episode": 3,
           "title": "Hyouka - Episode 3",
-          "url": "https://www.youtube.com/watch?v=k20GOXRvDMw",
-          "video_id": "k20GOXRvDMw"
+          "url": "https://www.youtube.com/watch?v=tNHz1bEjm4w",
+          "video_id": "tNHz1bEjm4w"
         },
         {
           "animeName": "Hyouka",
           "episode": 4,
           "title": "Hyouka - Episode 4",
-          "url": "https://www.youtube.com/watch?v=K3Zm3m9NTM8",
-          "video_id": "K3Zm3m9NTM8"
+          "url": "https://www.youtube.com/watch?v=QCyeP9K5iVg",
+          "video_id": "QCyeP9K5iVg"
         },
         {
           "animeName": "Hyouka",
           "episode": 5,
           "title": "Hyouka - Episode 5",
-          "url": "https://www.youtube.com/watch?v=enfFGKrlSmM",
-          "video_id": "enfFGKrlSmM"
+          "url": "https://www.youtube.com/watch?v=HTdK7eeIDbk",
+          "video_id": "HTdK7eeIDbk"
         },
         {
           "animeName": "Hyouka",
           "episode": 6,
           "title": "Hyouka - Episode 6",
-          "url": "https://www.youtube.com/watch?v=_rHZ2zTSAr4",
-          "video_id": "_rHZ2zTSAr4"
+          "url": "https://www.youtube.com/watch?v=MjhRIbbzngE",
+          "video_id": "MjhRIbbzngE"
         },
         {
           "animeName": "Hyouka",
           "episode": 7,
           "title": "Hyouka - Episode 7",
-          "url": "https://www.youtube.com/watch?v=pmE1i82TRE0",
-          "video_id": "pmE1i82TRE0"
+          "url": "https://www.youtube.com/watch?v=cWolCPMvkkQ",
+          "video_id": "cWolCPMvkkQ"
         },
         {
           "animeName": "Hyouka",
@@ -70207,7 +70264,7 @@
         }
       ],
       "episode_count": 22,
-      "thumbnail_video_id": "b6B1febQpvE",
+      "thumbnail_video_id": "gWcoYbb4Aik",
       "min_episode": 1,
       "marathon_video_id": null,
       "marathon_title": null,
@@ -80124,9 +80181,16 @@
           "title": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan - Episode 25",
           "url": "https://www.youtube.com/watch?v=gxWhWZ0rlMo",
           "video_id": "gxWhWZ0rlMo"
+        },
+        {
+          "animeName": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan",
+          "episode": 26,
+          "title": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan - Episode 26",
+          "url": "https://www.youtube.com/watch?v=uAWSElW88dA",
+          "video_id": "uAWSElW88dA"
         }
       ],
-      "episode_count": 25,
+      "episode_count": 26,
       "thumbnail_video_id": "hJyYH0FFIj0",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -80233,9 +80297,16 @@
           "title": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan - Episode 14",
           "url": "https://www.youtube.com/watch?v=LRiLLRQoA3U",
           "video_id": "LRiLLRQoA3U"
+        },
+        {
+          "animeName": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan (Dub Indo)",
+          "episode": 15,
+          "title": "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan - Episode 15",
+          "url": "https://www.youtube.com/watch?v=BLj-e6v43NU",
+          "video_id": "BLj-e6v43NU"
         }
       ],
-      "episode_count": 14,
+      "episode_count": 15,
       "thumbnail_video_id": "R0LNrbdsuio",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -81047,9 +81118,27 @@
           "video_id": "e8fE9W2xBo4",
           "is_donghua": true,
           "is_marathon": true
+        },
+        {
+          "animeName": "King of Eternal Night",
+          "episode": 37,
+          "title": "【King of Eternal Night】EP37 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=mmZX7NojS78",
+          "video_id": "mmZX7NojS78",
+          "is_donghua": true,
+          "is_marathon": true
+        },
+        {
+          "animeName": "King of Eternal Night",
+          "episode": 38,
+          "title": "【King of Eternal Night】EP38 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=P5VLZanZ_Iw",
+          "video_id": "P5VLZanZ_Iw",
+          "is_donghua": true,
+          "is_marathon": true
         }
       ],
-      "episode_count": 34,
+      "episode_count": 36,
       "thumbnail_video_id": "XUUdL_Ih_Q0",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -89599,6 +89688,80 @@
       "is_donghua": true
     },
     {
+      "name": "Maji Meow",
+      "videos": [
+        {
+          "animeName": "Maji Meow",
+          "episode": 1,
+          "title": "Maji Meow - Episode 1",
+          "url": "https://www.youtube.com/watch?v=U7cVz1MzAq0",
+          "video_id": "U7cVz1MzAq0"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 11,
+          "title": "Maji Meow - Episode 11",
+          "url": "https://www.youtube.com/watch?v=SkovqVJ3gOg",
+          "video_id": "SkovqVJ3gOg"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 21,
+          "title": "Maji Meow - Episode 21",
+          "url": "https://www.youtube.com/watch?v=I_JsU1oqFts",
+          "video_id": "I_JsU1oqFts"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 31,
+          "title": "Maji Meow - Episode 31",
+          "url": "https://www.youtube.com/watch?v=FVKKEA2Shnc",
+          "video_id": "FVKKEA2Shnc"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 41,
+          "title": "Maji Meow - Episode 41",
+          "url": "https://www.youtube.com/watch?v=VZia5fu7VbA",
+          "video_id": "VZia5fu7VbA"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 51,
+          "title": "Maji Meow - Episode 51",
+          "url": "https://www.youtube.com/watch?v=K_Lmsxj7dSw",
+          "video_id": "K_Lmsxj7dSw"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 61,
+          "title": "Maji Meow - Episode 61",
+          "url": "https://www.youtube.com/watch?v=aynaeNk1d8k",
+          "video_id": "aynaeNk1d8k"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 71,
+          "title": "Maji Meow - Episode 71",
+          "url": "https://www.youtube.com/watch?v=K_36wxz6dR4",
+          "video_id": "K_36wxz6dR4"
+        },
+        {
+          "animeName": "Maji Meow",
+          "episode": 81,
+          "title": "Maji Meow - Episode 81",
+          "url": "https://www.youtube.com/watch?v=JyXDO279DCA",
+          "video_id": "JyXDO279DCA"
+        }
+      ],
+      "episode_count": 9,
+      "thumbnail_video_id": "U7cVz1MzAq0",
+      "min_episode": 1,
+      "marathon_video_id": null,
+      "marathon_title": null,
+      "is_donghua": false
+    },
+    {
       "name": "MAO",
       "videos": [
         {
@@ -90522,11 +90685,11 @@
           "is_marathon": true
         },
         {
-          "animeName": "Martial Universe",
+          "animeName": "INDOSUB Martial Universe Clip2 Season 7",
           "episode": 7,
-          "title": "🌟INDOSUB | Martial Universe S1 EP 07 | Yuewen Animation",
-          "url": "https://www.youtube.com/watch?v=vVBGXb70FG8",
-          "video_id": "vVBGXb70FG8",
+          "title": "🌟 INDOSUB Martial Universe  Clip2 s7 ep 7 |   | Yuewen Animation",
+          "url": "https://www.youtube.com/watch?v=A7dI3jiw1pw",
+          "video_id": "A7dI3jiw1pw",
           "is_donghua": true,
           "is_marathon": true
         },
@@ -97006,9 +97169,23 @@
           "title": "Mushoku Tensei: Jobless Reincarnation Season 3 - Episode 12",
           "url": "https://www.youtube.com/watch?v=SvIqLgQHg6Q",
           "video_id": "SvIqLgQHg6Q"
+        },
+        {
+          "animeName": "Mushoku Tensei: Jobless Reincarnation Season 3 (Dub Indo)",
+          "episode": 13,
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 3 - Episode 13",
+          "url": "https://www.youtube.com/watch?v=FCGUT6uMxyY",
+          "video_id": "FCGUT6uMxyY"
+        },
+        {
+          "animeName": "Mushoku Tensei: Jobless Reincarnation Season 3 (Dub Indo)",
+          "episode": 14,
+          "title": "Mushoku Tensei: Jobless Reincarnation Season 3 - Episode 14",
+          "url": "https://www.youtube.com/watch?v=8QXqxDGFxEc",
+          "video_id": "8QXqxDGFxEc"
         }
       ],
-      "episode_count": 12,
+      "episode_count": 14,
       "thumbnail_video_id": "ByH1A7y6RCU",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -104412,8 +104589,8 @@
           "animeName": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain",
           "episode": 9,
           "title": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain - Episode 9",
-          "url": "https://www.youtube.com/watch?v=yonZYhYf4iE",
-          "video_id": "yonZYhYf4iE"
+          "url": "https://www.youtube.com/watch?v=IITNLQlHbII",
+          "video_id": "IITNLQlHbII"
         },
         {
           "animeName": "Pembunuh Terhebat di Dunia Reinkarnasi Menjadi Bangsawan Dunia lain",
@@ -105291,9 +105468,16 @@
           "title": "Pernikahan Kunang-kunang - Episode 9",
           "url": "https://www.youtube.com/watch?v=4GpYdPUx7VA",
           "video_id": "4GpYdPUx7VA"
+        },
+        {
+          "animeName": "Pernikahan Kunang-kunang",
+          "episode": 10,
+          "title": "Pernikahan Kunang-kunang - Episode 10",
+          "url": "https://www.youtube.com/watch?v=1-o5P7eiyw0",
+          "video_id": "1-o5P7eiyw0"
         }
       ],
-      "episode_count": 9,
+      "episode_count": 10,
       "thumbnail_video_id": "KU1QRn49_iU",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -105330,9 +105514,23 @@
           "title": "Pernikahan Kunang-kunang - Episode 4",
           "url": "https://www.youtube.com/watch?v=5USC3RHtfrU",
           "video_id": "5USC3RHtfrU"
+        },
+        {
+          "animeName": "Pernikahan Kunang-kunang (Dub Indo)",
+          "episode": 5,
+          "title": "Pernikahan Kunang-kunang - Episode 5",
+          "url": "https://www.youtube.com/watch?v=9_zMZLB7yGs",
+          "video_id": "9_zMZLB7yGs"
+        },
+        {
+          "animeName": "Pernikahan Kunang-kunang (Dub Indo)",
+          "episode": 6,
+          "title": "Pernikahan Kunang-kunang - Episode 6",
+          "url": "https://www.youtube.com/watch?v=wFmlNeKCe-0",
+          "video_id": "wFmlNeKCe-0"
         }
       ],
-      "episode_count": 4,
+      "episode_count": 6,
       "thumbnail_video_id": "_2yNEf96QJM",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -107575,9 +107773,16 @@
           "title": "Raja Binatang Dewa Perang Dandivine - Episode 11",
           "url": "https://www.youtube.com/watch?v=xDLT7Q3F34s",
           "video_id": "xDLT7Q3F34s"
+        },
+        {
+          "animeName": "Raja Binatang Dewa Perang Dandivine",
+          "episode": 12,
+          "title": "Raja Binatang Dewa Perang Dandivine - Episode 12",
+          "url": "https://www.youtube.com/watch?v=jNQyc9ZL1s4",
+          "video_id": "jNQyc9ZL1s4"
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "ne8L14oEe1I",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -110451,9 +110656,16 @@
           "title": "Rilakkuma - Episode 37",
           "url": "https://www.youtube.com/watch?v=e2aQU1IQNtg",
           "video_id": "e2aQU1IQNtg"
+        },
+        {
+          "animeName": "Rilakkuma",
+          "episode": 38,
+          "title": "Rilakkuma - Episode 38",
+          "url": "https://www.youtube.com/watch?v=qY9mJCNwons",
+          "video_id": "qY9mJCNwons"
         }
       ],
-      "episode_count": 37,
+      "episode_count": 38,
       "thumbnail_video_id": "LZZzYVfNw78",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -126860,9 +127072,17 @@
           "url": "https://www.youtube.com/watch?v=2Xk_hOQuapo",
           "video_id": "2Xk_hOQuapo",
           "is_marathon": true
+        },
+        {
+          "animeName": "TETSURYO! meet with Tetsudou Musume",
+          "episode": 12,
+          "title": "《TETSURYO! meet with Tetsudou Musume》#12 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=GtrZr3RRkVM",
+          "video_id": "GtrZr3RRkVM",
+          "is_marathon": true
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "UibPnHAex3E",
       "min_episode": 1,
       "marathon_video_id": "UibPnHAex3E",
@@ -128297,9 +128517,27 @@
           "video_id": "omIjtkXZ-a0",
           "is_donghua": true,
           "is_marathon": true
+        },
+        {
+          "animeName": "The Blind Necromancer",
+          "episode": 32,
+          "title": "【The Blind Necromancer】EP32 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=swNSRk1QNV0",
+          "video_id": "swNSRk1QNV0",
+          "is_donghua": true,
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Blind Necromancer",
+          "episode": 33,
+          "title": "【The Blind Necromancer】EP33 | MULTISUB | YOUKU ANIMATION",
+          "url": "https://www.youtube.com/watch?v=Kx4NZDZMj1k",
+          "video_id": "Kx4NZDZMj1k",
+          "is_donghua": true,
+          "is_marathon": true
         }
       ],
-      "episode_count": 29,
+      "episode_count": 31,
       "thumbnail_video_id": "MLInRxoGirg",
       "min_episode": 1,
       "marathon_video_id": "MLInRxoGirg",
@@ -130882,9 +131120,16 @@
           "title": "The Detective Is Already Dead. Season 2 - Episode 11",
           "url": "https://www.youtube.com/watch?v=VxFL8vQa5VA",
           "video_id": "VxFL8vQa5VA"
+        },
+        {
+          "animeName": "The Detective Is Already Dead. Season 2",
+          "episode": 12,
+          "title": "The Detective Is Already Dead. Season 2 - Episode 12",
+          "url": "https://www.youtube.com/watch?v=ihv25EMPxu4",
+          "video_id": "ihv25EMPxu4"
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "OwQluHyIlOg",
       "min_episode": 1,
       "marathon_video_id": null,
@@ -133946,105 +134191,200 @@
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 1,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#1 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=2cvQWcxqyro",
-          "video_id": "2cvQWcxqyro",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#1 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=8yiqFMqguh0",
+          "video_id": "8yiqFMqguh0"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 2,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#2 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=Rp9LjS80MkQ",
-          "video_id": "Rp9LjS80MkQ",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#2 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=GD7cS_lBA5k",
+          "video_id": "GD7cS_lBA5k"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 3,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#3 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=3FNeCI-CHoU",
-          "video_id": "3FNeCI-CHoU",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#3 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=muuieDBue9k",
+          "video_id": "muuieDBue9k"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 4,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#4 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=3JzsTEQG7Ck",
-          "video_id": "3JzsTEQG7Ck",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#4 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=45fStXIsVY8",
+          "video_id": "45fStXIsVY8"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 5,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#5 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=i4C82wtuhIg",
-          "video_id": "i4C82wtuhIg",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#5 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=7KAcZJql-ak",
+          "video_id": "7KAcZJql-ak"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 6,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#6 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=iP8PSgKEvJE",
-          "video_id": "iP8PSgKEvJE",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#6 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=7QQPS_kTccw",
+          "video_id": "7QQPS_kTccw"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 7,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#7 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=-CQXcqrcTaw",
-          "video_id": "-CQXcqrcTaw",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#7 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=9TCL2p_Q-rs",
+          "video_id": "9TCL2p_Q-rs"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 8,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#8 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=Va6owiU7WzY",
-          "video_id": "Va6owiU7WzY",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#8 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=3g4ecISOE-8",
+          "video_id": "3g4ecISOE-8"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 9,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#9 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=t_lpx067O08",
-          "video_id": "t_lpx067O08",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#9 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=GGP8dFkMHzU",
+          "video_id": "GGP8dFkMHzU"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 10,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#10 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=ohIWBUa5Tso",
-          "video_id": "ohIWBUa5Tso",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#10 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=HBc0FHW9wp8",
+          "video_id": "HBc0FHW9wp8"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 11,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#11 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=IJLfL_u21Jw",
-          "video_id": "IJLfL_u21Jw",
-          "is_marathon": true
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#11 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=0Xxpf6_i6Y0",
+          "video_id": "0Xxpf6_i6Y0"
         },
         {
           "animeName": "The Iceblade Sorcerer Shall Rule the World",
           "episode": 12,
-          "title": "《The Iceblade Sorcerer Shall Rule the World》#12 (ENG sub | JP dub)【Ani-One Asia】",
-          "url": "https://www.youtube.com/watch?v=rxSbLS27jtQ",
-          "video_id": "rxSbLS27jtQ",
+          "title": "《The Iceblade Sorcerer Shall Rule the World》#12 (ID sub)【Ani-One Indonesia】",
+          "url": "https://www.youtube.com/watch?v=ii3ezAlVcJQ",
+          "video_id": "ii3ezAlVcJQ"
+        }
+      ],
+      "episode_count": 12,
+      "thumbnail_video_id": "8yiqFMqguh0",
+      "min_episode": 1,
+      "marathon_video_id": null,
+      "marathon_title": null,
+      "is_donghua": false
+    },
+    {
+      "name": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+      "videos": [
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 1,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#1 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=PdX7UlscPQQ",
+          "video_id": "PdX7UlscPQQ",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 2,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#2 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=4kifmM4xSes",
+          "video_id": "4kifmM4xSes",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 3,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#3 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=ctzwK9x3F2s",
+          "video_id": "ctzwK9x3F2s",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 4,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#4 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=KIjCH2lhARc",
+          "video_id": "KIjCH2lhARc",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 5,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#5 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=IaW4q5h4qcI",
+          "video_id": "IaW4q5h4qcI",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 6,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#6 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=TDtGMtSn0Ns",
+          "video_id": "TDtGMtSn0Ns",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 7,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#7 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=YyRW-u9E0U4",
+          "video_id": "YyRW-u9E0U4",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 8,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#8 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=ubVU9iJsUIE",
+          "video_id": "ubVU9iJsUIE",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 9,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#9 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=8VBrgrgcv3Y",
+          "video_id": "8VBrgrgcv3Y",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 10,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#10 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=UIo2wdQFpjE",
+          "video_id": "UIo2wdQFpjE",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 11,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#11 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=1Wa4NMcCzEM",
+          "video_id": "1Wa4NMcCzEM",
+          "is_marathon": true
+        },
+        {
+          "animeName": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
+          "episode": 12,
+          "title": "《The Iceblade Sorcerer Shall Rule the World Ⅱ》#12 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=16ZZyEw2I7A",
+          "video_id": "16ZZyEw2I7A",
           "is_marathon": true
         }
       ],
       "episode_count": 12,
-      "thumbnail_video_id": "2cvQWcxqyro",
+      "thumbnail_video_id": "PdX7UlscPQQ",
       "min_episode": 1,
-      "marathon_video_id": "2cvQWcxqyro",
-      "marathon_title": "The Iceblade Sorcerer Shall Rule the World",
+      "marathon_video_id": "PdX7UlscPQQ",
+      "marathon_title": "The Iceblade Sorcerer Shall Rule the World Ⅱ",
       "is_donghua": false
     },
     {
@@ -148498,9 +148838,17 @@
           "url": "https://www.youtube.com/watch?v=mOWOPjyfGeI",
           "video_id": "mOWOPjyfGeI",
           "is_marathon": true
+        },
+        {
+          "animeName": "The Vermilion Mask",
+          "episode": 12,
+          "title": "《The Vermilion Mask》#12 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=KkYLabNM8dw",
+          "video_id": "KkYLabNM8dw",
+          "is_marathon": true
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "nqUqZqujBzw",
       "min_episode": 1,
       "marathon_video_id": "nqUqZqujBzw",
@@ -160755,9 +161103,17 @@
           "url": "https://www.youtube.com/watch?v=-y-1f9L4Kj4",
           "video_id": "-y-1f9L4Kj4",
           "is_marathon": true
+        },
+        {
+          "animeName": "YU-SANCHi! from YU-HACHi",
+          "episode": 12,
+          "title": "《YU-SANCHi! from YU-HACHi》#12 (ENG sub | JP dub)【Ani-One Asia】",
+          "url": "https://www.youtube.com/watch?v=odGW_57msEU",
+          "video_id": "odGW_57msEU",
+          "is_marathon": true
         }
       ],
-      "episode_count": 11,
+      "episode_count": 12,
       "thumbnail_video_id": "afA73Ty66ac",
       "min_episode": 1,
       "marathon_video_id": "afA73Ty66ac",
@@ -162207,6 +162563,6 @@
       "is_donghua": false
     }
   ],
-  "total_series": 990,
-  "last_updated": "2026-12-22"
+  "total_series": 992,
+  "last_updated": "2026-12-29"
 }
